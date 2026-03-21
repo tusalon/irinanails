@@ -1,20 +1,20 @@
 {
-  "name": "Daylin Corona Home Studio",
-  "short_name": "Daylin Corona",
-  "description": "Belleza - Tu espacio de cuidado personal",
-  "start_url": "/daylincorona-homestudio/",
-  "scope": "/daylincorona-homestudio/",
+  "name": "Irina nails",
+  "short_name": "Irina",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/irinanails/",
+  "scope": "/irinanails/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/daylincorona-homestudio/icons/icon-192x192.png",
+      "src": "/irinanails/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/daylincorona-homestudio/icons/icon-512x512.png",
+      "src": "/irinanails/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

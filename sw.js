@@ -1,22 +1,22 @@
-// sw.js - Service Worker para Daylin Corona Home Studio
+// sw.js - Service Worker para Irina nails
 
-const CACHE_NAME = 'daylin-corona-home-studio-v1';
+const CACHE_NAME = 'irina-nails-v1';
 const urlsToCache = [
-  '/daylincorona-homestudio/',
-  '/daylincorona-homestudio/index.html',
-  '/daylincorona-homestudio/admin.html',
-  '/daylincorona-homestudio/admin-login.html',
-  '/daylincorona-homestudio/setup-wizard.html',
-  '/daylincorona-homestudio/editar-negocio.html',
-  '/daylincorona-homestudio/manifest.json',
-  '/daylincorona-homestudio/icons/icon-72x72.png',
-  '/daylincorona-homestudio/icons/icon-96x96.png',
-  '/daylincorona-homestudio/icons/icon-128x128.png',
-  '/daylincorona-homestudio/icons/icon-144x144.png',
-  '/daylincorona-homestudio/icons/icon-152x152.png',
-  '/daylincorona-homestudio/icons/icon-192x192.png',
-  '/daylincorona-homestudio/icons/icon-384x384.png',
-  '/daylincorona-homestudio/icons/icon-512x512.png'
+  '/irinanails/',
+  '/irinanails/index.html',
+  '/irinanails/admin.html',
+  '/irinanails/admin-login.html',
+  '/irinanails/setup-wizard.html',
+  '/irinanails/editar-negocio.html',
+  '/irinanails/manifest.json',
+  '/irinanails/icons/icon-72x72.png',
+  '/irinanails/icons/icon-96x96.png',
+  '/irinanails/icons/icon-128x128.png',
+  '/irinanails/icons/icon-144x144.png',
+  '/irinanails/icons/icon-152x152.png',
+  '/irinanails/icons/icon-192x192.png',
+  '/irinanails/icons/icon-384x384.png',
+  '/irinanails/icons/icon-512x512.png'
 ];
 
 // ============================================
@@ -108,7 +108,7 @@ self.addEventListener('fetch', event => {
           }
           // Si no hay cache y es imagen, devolver icon por defecto
           if (event.request.url.match(/\.(jpg|jpeg|png|gif|svg|webp)$/)) {
-            return caches.match('/daylincorona-homestudio/icons/icon-192x192.png');
+            return caches.match('/irinanails/icons/icon-192x192.png');
           }
           return new Response('Error de red', { status: 408 });
         });
@@ -138,6 +138,6 @@ self.addEventListener('message', event => {
   }
 });
 
-console.log('✅ Service Worker configurado para Daylin Corona Home Studio');
+console.log('✅ Service Worker configurado para Irina nails');
 console.log('📦 Cache:', CACHE_NAME);
 console.log('📄 Archivos a cachear:', urlsToCache.length);
